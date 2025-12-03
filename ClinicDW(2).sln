@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31313.79
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "ClinicDW(2)", "ClinicDW(2)\ClinicDW(2).dtproj", "{DC700188-D898-4A26-9EC6-57CEF5493FD2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC700188-D898-4A26-9EC6-57CEF5493FD2}.Development|Default.ActiveCfg = Development
+		{DC700188-D898-4A26-9EC6-57CEF5493FD2}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3FD82A2-3732-49F5-B12E-6D3AE821CABA}
+	EndGlobalSection
+EndGlobal
